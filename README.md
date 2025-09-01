@@ -39,7 +39,7 @@ A RESTful API built with FastAPI to manage user accounts and transactions. It su
 1. Clone the repo:
 
 ```bash
-
+git clone https://github.com/harish050406/AMRR_Assignment/tree/main
 ```
 
 2. Start the containers:
